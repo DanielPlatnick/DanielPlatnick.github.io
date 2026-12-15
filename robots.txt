@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://danielplatnick.github.io/sitemap.xml
